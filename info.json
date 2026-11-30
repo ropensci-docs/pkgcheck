@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "d149f2b5dccf1ef31a17d77ecb61fc8e79e588f5",
+    "author": "Mauro Lepore <maurolepore@gmail.com>",
+    "time": "2026-11-30T11:16:34Z",
+    "files": 3,
+    "merge": true,
+    "message": "Merge pull request #467 from ropensci-review-tools/no-exceptions"
+  },
+  "repo": "https://github.com/ropensci-review-tools/pkgcheck",
+  "pkg": "pkgcheck",
+  "time": "2026-11-30T11:37:35Z"
+}
