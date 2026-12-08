@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "e1e1ec62e6edebdce819ed1a04c496ca7ce7ce0d",
+    "author": "Mauro Lepore <maurolepore@gmail.com>",
+    "time": "2026-12-08T21:25:58Z",
+    "files": 3,
+    "merge": false,
+    "message": "Update .pre-commit-config.yaml and other chores (#477)\n\n* Tidy files\n\n* Update pre-commit\n\nRemoved:\n- no-print-statement: better handle it with a code linter like jarl\n- deps-in-desc: better rely on R CMD check\n- where already unused:\n  - roxygenize\n  - codemeta-description-updated\n  - lintr\n  - pkgdown\n\nAlso excluded the end-of-line-fixer from directories that are mainteined\nmostly automatically, .e.g _snaps/. Also .github/workflow/ are typically\ncopied from elsewhere so best to port the files \"as is\"."
+  },
+  "repo": "https://github.com/ropensci-review-tools/pkgcheck",
+  "pkg": "pkgcheck",
+  "time": "2026-12-08T22:23:14Z"
+}
